@@ -1,5 +1,17 @@
 const items = [
   {
+    "id": "poohead",
+    "title": "PooHead: My 1996 DOS Card Game, Restored",
+    "category": "Retro",
+    "description": "A card game I wrote in Pascal in 1996, now playable in the browser with its original source and artwork preserved.",
+    "art": "archive-art",
+    "visual": "<img src=\"assets/projects/poohead/game.jpg\" alt=\"PooHead's blue DOS-style card table\" loading=\"lazy\" draggable=\"false\">",
+    "url": "articles/poohead/index.html",
+    "featured": false,
+    "date": "2026-10-24",
+    "body": "<p>Back in August 1996, I wrote a card game in Pascal for DOS. The surviving source includes revisions through February 1997, plus the executable, the tiny font and the original PCX artwork. I recently dug it out and gave it a new life in the browser.</p><figure><img src=\"assets/projects/poohead/game.jpg\" alt=\"PooHead's blue DOS-style card table\" loading=\"eager\"><figcaption>The 320 × 200 card table, scaled for a modern browser.</figcaption></figure><p>The game is now called <strong>PooHead</strong>. It keeps the three-layer card layout, the two computer opponents and the rather unusual mouse controls from my old version. The browser edition reads copies of the original graphics and font rather than replacing them with modern card art.</p><p><a href=\"https://deanthecoder.github.io/PooHead/\" rel=\"noopener\" target=\"_blank\">Play PooHead ↗</a> · <a href=\"https://github.com/deanthecoder/PooHead\" rel=\"noopener\" target=\"_blank\">Browse the original Pascal source ↗</a></p>"
+  },
+  {
     "id": "earthrise",
     "title": "Standing on the Moon in VR",
     "category": "Builds",
