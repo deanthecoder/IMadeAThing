@@ -1,5 +1,17 @@
 const items = [
   {
+    "id": "xtris",
+    "title": "Xtris: My 1996 DOS Puzzle Game, Restored",
+    "category": "Retro",
+    "description": "A snowy falling-block game I wrote in C in 1996, now playable in the browser with its original source and art preserved.",
+    "art": "archive-art",
+    "visual": "<img src=\"assets/projects/xtris/game.jpg\" alt=\"Xtris playing field with colorful blocks, falling snow, and a snowman\" loading=\"lazy\" draggable=\"false\">",
+    "url": "articles/xtris/index.html",
+    "featured": false,
+    "date": "2026-10-24",
+    "body": "<p>In 1996, I wrote Xtris in C for DOS: a falling-block puzzle game with 13 shapes, a snowy playfield, sound effects and a hall of fame. The original executable and intro screen both date it to 1996, even though the folder I later stored it in says 1999.</p><figure><img src=\"assets/projects/xtris/game.jpg\" alt=\"Xtris playing field with colorful blocks, falling snow, and a snowman\" loading=\"eager\"><figcaption>The original 320 × 200 graphics, running again in a browser.</figcaption></figure><p>The new edition keeps the original block patterns, shaded sprites, artwork, font, score rules and sounds. It draws into a 320 × 200 indexed-colour screen that scales to fit a modern browser, while browser storage keeps a fresh hall of fame.</p><p><a href=\"https://deanthecoder.github.io/Xtris/\" rel=\"noopener\" target=\"_blank\">Play Xtris ↗</a> · <a href=\"https://github.com/deanthecoder/Xtris\" rel=\"noopener\" target=\"_blank\">Browse the original C source ↗</a></p>"
+  },
+  {
     "id": "poohead",
     "title": "PooHead: My 1996 DOS Card Game, Restored",
     "category": "Retro",
