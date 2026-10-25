@@ -36,7 +36,8 @@ function openItem(item,source,focusTarget=source){
 function cancelFeatured(){userChose=true;clearTimeout(featuredTimer)}
 function stopCarousel(){cancelAnimationFrame(carouselFrame);carouselFrame=0}
 const featuredItems=()=>items.filter(item=>item.featured).sort((a,b)=>(a.featuredRank??Number.MAX_SAFE_INTEGER)-(b.featuredRank??Number.MAX_SAFE_INTEGER));
-const filtered=()=>category==='Featured'?featuredItems():items.filter(x=>category!==null&&(category==='All'||x.category===category));
+const newestItems=()=>items.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);
+const filtered=()=>category==='Newest'?newestItems():category==='Featured'?featuredItems():items.filter(x=>category!==null&&(category==='All'||x.category===category));
 items.forEach(item=>{
  const card=document.createElement('button');card.className='card';card.dataset.id=item.id;
  card.innerHTML=`<div class="visual ${item.art}">${cardVisualFor(item)}<span class="kind">${item.category==='Articles'?'DEV NOTE':item.category.toUpperCase()}</span></div><div class="card-body"><h2>${item.title}</h2><p>${item.description}</p><span class="open-label">${item.externalUrl?'View shader':item.category==='Articles'?'Read the note':'Explore project'} &nbsp; ↗</span></div>`;
