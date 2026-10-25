@@ -1,5 +1,17 @@
 const items = [
   {
+    "id": "demo1996",
+    "title": "Demo1996: Bringing My DOS Graphics Demo Back to Life",
+    "category": "Retro",
+    "description": "A graphics demo I wrote in C in 1996, restored for the browser with its original artwork, cube sequence and plasma effect.",
+    "art": "archive-art",
+    "visual": "<img src=\"assets/projects/demo1996/plasma.jpg\" alt=\"Red and yellow plasma patterns from Demo1996\" loading=\"lazy\" draggable=\"false\">",
+    "url": "articles/demo1996/index.html",
+    "featured": false,
+    "date": "2026-10-25",
+    "body": "<p>In April and May 1996, I put together a graphics demo in C for DOS. It opened with <strong>Edis Enterprises presents The Stack</strong>, then worked through a set of 320 × 200 graphics experiments. Thirty years later, I found the source, executable and working artwork in my code archive and gave it another run in the browser.</p>\n<figure><img src=\"assets/projects/demo1996/cube.jpg\" alt=\"White lines moving toward a dotted square over the original blue background\" loading=\"eager\"><figcaption>Lines move in from the screen corners to form the wireframe.</figcaption></figure>\n<p>The cube sequence starts with seven dots along each edge, growing out from the center. Lines then move in from the screen corners, followed by a rotating wireframe that shrinks away and a cube mapped with the original skull texture. After that comes a sine-wave scrolling message and a red-and-yellow plasma effect.</p>\n<figure><img src=\"assets/projects/demo1996/plasma.jpg\" alt=\"Red and yellow plasma patterns from Demo1996\" loading=\"lazy\"><figcaption>The plasma, using the original lookup formula and doubled pixels.</figcaption></figure>\n<p>Getting those details back meant reading the C and assembly rather carefully. The cube uses orthographic projection, and the plasma draws 160 × 100 samples as 2 × 2 pixels. Those small choices make a visible difference: an early version of the restoration lost the line transition and introduced seams in the plasma by sampling it incorrectly.</p>\n<p>The browser edition uses the original image data and recreates the effects in JavaScript. The repository preserves the DOS executable, C source, packed graphics, working PCX files and shared graphics libraries. Exact timing and some edge pixels still need comparison with the DOS executable, so this remains a recreation guided by the source.</p>\n<p>The old notes mention a MOD soundtrack, but they do not identify a track and the saved demo contains no music playback code. For now, the restoration is silent.</p>\n<p><a href=\"https://deanthecoder.github.io/Demo1996/\" rel=\"noopener\" target=\"_blank\">Run Demo1996 ↗</a> · <a href=\"https://github.com/deanthecoder/Demo1996\" rel=\"noopener\" target=\"_blank\">Browse the original C source ↗</a></p>"
+  },
+  {
     "id": "xtris",
     "title": "Xtris: My 1996 DOS Puzzle Game, Restored",
     "category": "Retro",
