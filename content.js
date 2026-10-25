@@ -1,5 +1,17 @@
 const items = [
   {
+    "id": "deandesk96",
+    "title": "DeanDesk96: My Teenage Attempt at Windows 95",
+    "category": "Retro",
+    "description": "When Windows 95 arrived, I tried writing my own desktop UI in C. The original DOS program now runs in a browser, bugs and all.",
+    "art": "archive-art",
+    "visual": "<img src=\"assets/projects/deandesk96/desktop.png\" alt=\"DeanDesk96's teal DOS desktop with its original windows and controls\" loading=\"lazy\" draggable=\"false\">",
+    "url": "articles/deandesk96/index.html",
+    "featured": false,
+    "date": "2026-10-25",
+    "body": "<p>I was only a teenager when Windows 95 came out, and I was amazed at how cool it looked. After spending much of my childhood using DOS, and then some time using Windows 3.11, the graphics in '95 were on a whole new level.</p>\n<p>Not having much money, I thought I'd try writing my own version of the UI using C...</p>\n<figure><img src=\"assets/projects/deandesk96/desktop.png\" alt=\"DeanDesk96's original teal desktop with five small windows, a color spinner and scrollbars\" loading=\"eager\"><figcaption>The original DOS desktop, running again in a browser.</figcaption></figure>\n<p>What survives is a small desktop experiment with movable and resizable windows, title-bar controls, buttons, a color spinner, scrollbars and a user-defined clickable area. The buttons even give a very short PC-speaker beep. The window captions are exactly as I left them, including “I'm gonna' sneeze.” and “Be useful-Die young.”</p>\n<p>The source and icon files are dated May and June 1995; the surviving executable is dated December 1996. That executable gives the restored project its name: <strong>DeanDesk96</strong>.</p>\n<h2>Keeping the original behavior</h2>\n<p>The browser version runs the unmodified DOS executable inside DOSBox. That preserves the actual drawing routines, tiny Borland BGI font, icons, mouse handling and window behavior. Dragging a window shows the original red outline before the window moves when the mouse is released.</p>\n<p>The repository also preserves the original C source, icon definitions and shared mouse library. The small browser host adds scaling, full-screen and restart controls.</p>\n<h2>The bugs survived too</h2>\n<p>There are stray characters in the colored swatch beside the spinner. In the source, that label gets an empty caption, but the label routine only allocates caption memory for a nonempty string. The drawing code then tries to display it anyway. Running the original executable brings the old mistake back along with everything else.</p>\n<p>Cool to see some of the actual bugs in the code too!</p>\n<p><a href=\"https://deanthecoder.github.io/DeanDesk96/\" rel=\"noopener\" target=\"_blank\">Run DeanDesk96 ↗</a> · <a href=\"https://github.com/deanthecoder/DeanDesk96\" rel=\"noopener\" target=\"_blank\">Browse the original C source ↗</a></p>"
+  },
+  {
     "id": "demo1996",
     "title": "Demo1996: Bringing My DOS Graphics Demo Back to Life",
     "category": "Retro",
