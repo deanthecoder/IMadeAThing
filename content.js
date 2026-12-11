@@ -1,5 +1,17 @@
 const items = [
   {
+    "id": "goldenaxe",
+    "title": "Golden Axe Started as a Screensaver",
+    "category": "Retro",
+    "description": "How a playable screensaver became a standalone C# recreation of the arcade campaign, complete with dragon fire, moving shadows and a frog.",
+    "art": "archive-art",
+    "visual": "<img src=\"assets/projects/goldenaxe/dragon-ride.webp\" alt=\"Tyris riding a red dragon through the first forest\" loading=\"lazy\" draggable=\"false\">",
+    "url": "articles/goldenaxe/index.html",
+    "featured": false,
+    "date": "2026-12-11",
+    "body": "\n<p>As a kid I spent hours watching people play Golden Axe at the arcade while I rationed out the money I had to play it myself. Even the demo was worth sticking around for. Years later, when I wanted a playable screensaver for <a href=\"https://github.com/deanthecoder/G33kShell\">G33kShell</a>, I knew what I wanted to see when the computer went idle.</p>\n<p>That screensaver grew into a standalone C# recreation of the full arcade campaign. It still has an attract mode. Leave the title screen alone for fifteen seconds and a hero takes over, breaks out of crowds and picks when to spend a potion. Watching it get itself into trouble is half the fun.</p>\n<figure><img src=\"assets/projects/goldenaxe/dragon-ride.webp\" alt=\"Tyris riding a red dragon through the first forest\" width=\"640\" height=\"448\" loading=\"eager\"><figcaption>Tyris on a stolen dragon in the opening forest.</figcaption></figure>\n<h2>Keeping the arcade pixels</h2>\n<p>The renderer works in the original 320 × 224 coordinate space. At camp, each fighter’s shadow is darkest near their feet and swings around as they move past the fire. In the forest, dragon fire leaves a glow on the ground that cools after the flame has gone. A sword swipe is translucent enough for the scenery to show through.</p>\n<p>Some of the changes are easier to notice over a whole level. Green gradually comes into the trees as you cross the first forest. Later, on the eagle’s back, the sky shifts from blue to peach while you’re busy fighting.</p>\n<h2>The frog at camp</h2>\n<p>I found a hopping frog animation in the original arcade data. As far as I can tell, the game never used it. Camp seemed like a good home for it. While the party sleeps and the thieves help themselves to the potions, the frog hops through the background. If you’re busy getting your potions back, you can miss it entirely.</p>\n<p><a href=\"https://github.com/deanthecoder/GoldenAxe\">Visit the GoldenAxe repository on GitHub</a> for the source, downloads and controls.</p>\n<p>Golden Axe and its original artwork, music and sound effects belong to Sega. Thanks to atomic14 for documenting the System 16B arcade data.</p>\n"
+  },
+  {
     "id": "deandesk96",
     "title": "DeanDesk96: My Teenage Attempt at Windows 95",
     "category": "Retro",
